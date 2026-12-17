@@ -1,6 +1,6 @@
 # Glance
 
-An ambient personal wall dashboard PWA designed for an **iPad mini 2 (iOS 12.5.7, Landscape 1024×768)** — and modern iPads/desktops — with a stdlib-only **Go** API backend. Host it **locally on your LAN** or **serverless on Vercel**.
+一款专为**iPad mini 2（iOS 12.5.7，横屏1024×768分辨率）**及现代iPad/桌面设备设计的环境型个人墙式仪表盘PWA，采用仅含标准库的**Go语言**API后端。支持本地局域网部署或**无服务器部署至Vercel**。
 
 > [!TIP]
 > Prefer a ready-built native iPad app instead of self-hosting? If you’d rather skip the Vercel setup, GitHub forks, and config files, I also built a native iPadOS version — [Solari: Always-On Display](https://apps.apple.com/us/app/solari-always-on-display/id6839708217) — that works out of the box. Zero hosting or API keys.
