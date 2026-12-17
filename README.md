@@ -3,20 +3,19 @@
 一款专为**iPad mini 2（iOS 12.5.7，横屏1024×768分辨率）**及现代iPad/桌面设备设计的环境型个人墙式仪表盘PWA，采用仅含标准库的**Go语言**API后端。支持本地局域网部署或**无服务器部署至Vercel**。
 
 > [!TIP]
-> Prefer a ready-built native iPad app instead of self-hosting? If you’d rather skip the Vercel setup, GitHub forks, and config files, I also built a native iPadOS version — [Solari: Always-On Display](https://apps.apple.com/us/app/solari-always-on-display/id6839708217) — that works out of the box. Zero hosting or API keys.
+> 更倾向于使用现成的原生iPad应用，而非自建服务器？若想跳过Vercel配置、GitHub分支及配置文件的繁琐步骤，我还开发了一款原生iPadOS版本——Solari：全天候显示——开箱即用。无需任何托管服务或API密钥。 — [Solari: Always-On Display](https://apps.apple.com/us/app/solari-always-on-display/id6839708217) 
+## 屏幕截图
 
-## Screenshots
+以iPad mini 2的1024×768横向分辨率（Retina 2×）拍摄。
 
-Captured at the iPad mini 2's 1024×768 landscape resolution (Retina 2×).
-
-| Weather | Stocks |
+| 天气 | 股票 |
 |---|---|
 | ![Weather dashboard: live clock, current conditions, 24-hour ribbon, 5-day forecast, air quality, and multi-city cards](docs/screenshots/weather.jpg) | ![Stocks dashboard: selected symbol chart with timeframes and a 20-card watchlist](docs/screenshots/stocks.jpg) |
-| **Calendar** (demo mode) | **World** |
+| **日历**（演示模式） | **世界时钟** |
 | ![Calendar dashboard: month grid of color-coded Work, Personal, and Family events with Chinese lunar dates and US holidays, today's agenda, and a trip countdown](docs/screenshots/calendar.jpg) | ![World dashboard: day/night map with city arcs, aurora oval, ISS orbit, earthquakes, and FX currency cards](docs/screenshots/world.jpg) |
-| **Headlines** | **Photos** (demo mode) |
+| **标题**|**照片**（演示模式） |
 | ![Headlines dashboard: one column per RSS feed — Hacker News, Bay Area local news, and Chinese headlines](docs/screenshots/news.jpg) | ![Photos frame: full-bleed stock photo with capture date and location overlay](docs/screenshots/photos.jpg) |
-| **Night Ambient** | |
+| **夜间环境** | |
 | ![Night ambient mode: minimal analog clock with ticking second hand alongside date, current weather, and sunrise countdown](docs/screenshots/ambient.jpg) | |
 
 ---
